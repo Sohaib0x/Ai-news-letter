@@ -1,0 +1,6 @@
+{
+  "name": "Letterly AI",
+  "description": "Gemini-powered newsletter studio for creating, editing, previewing, and saving engaging newsletters across Marketing, AI, Technology, and Health Education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
